@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kingdom Apparel &mdash; FAQ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-logo">Kingdom Apparel</span>
+      <button id="close-menu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div id="announcement-bar">
+    Free Shipping On Orders Over &pound;50 &mdash; Use Code: KINGDOM
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="index.html" class="logo-text">Kingdom Apparel</a>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="cart.html" class="cart-icon-wrapper" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- FAQ Hero -->
+  <section id="faq-hero">
+    <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>FAQ</p>
+    <h1>Frequently Asked Questions</h1>
+    <p>Find quick answers to the most common questions about ordering, shipping, and returns.</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq-section">
+
+    <!-- Tab Bar -->
+    <div class="faq-tab-bar">
+      <button class="faq-tab-btn active" data-tab="faq-orders">Orders</button>
+      <button class="faq-tab-btn" data-tab="faq-shipping">Shipping</button>
+      <button class="faq-tab-btn" data-tab="faq-returns">Returns</button>
+      <button class="faq-tab-btn" data-tab="faq-products">Products</button>
+      <button class="faq-tab-btn" data-tab="faq-account">Account</button>
+    </div>
+
+    <!-- Orders -->
+    <div id="faq-orders" class="faq-tab-content active">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I place an order?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Simply browse our shop, select your size and quantity, and click &ldquo;Add to Cart&rdquo;. When you&rsquo;re ready, head to your cart and click &ldquo;Proceed to Checkout&rdquo;. You&rsquo;ll be guided through entering your details, choosing a shipping method, and completing payment.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I modify or cancel my order after placing it?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Orders can be modified or cancelled within 1 hour of being placed. After this window, your order will have entered our fulfilment process. Please contact our team as soon as possible at support@kingdomapparel.com and we&rsquo;ll do our best to help.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Will I receive an order confirmation?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. A confirmation email will be sent to your email address immediately after your order is placed. If you haven&rsquo;t received it within 15 minutes, please check your spam folder or contact our support team.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you offer gift wrapping or personalised notes?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. During checkout, you can add a personalised gift message at no extra charge. Premium gift wrapping is available for &pound;4.99 and can be selected on the cart page.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shipping -->
+    <div id="faq-shipping" class="faq-tab-content">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How long does delivery take?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Standard Delivery takes 3&ndash;5 business days and is free on all orders over &pound;50. Express Delivery (1&ndash;2 business days) is available for &pound;4.99. Next Day Delivery is &pound;9.99 for orders placed before 2pm.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do you ship internationally?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, we ship to over 40 countries worldwide. International delivery times typically range from 5&ndash;14 business days depending on your location. Import duties and taxes may apply and are the responsibility of the recipient.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I track my order?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Once your order has been dispatched, you&rsquo;ll receive a tracking number via email. You can use this to track your parcel directly through the carrier&rsquo;s website. Tracking information is typically activated within 24 hours of dispatch.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What happens if my parcel is lost or damaged?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>In the unlikely event that your order is lost or arrives damaged, please contact us within 7 days of the expected delivery date. We will investigate with the carrier and arrange a replacement or refund as quickly as possible.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Returns -->
+    <div id="faq-returns" class="faq-tab-content">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What is your returns policy?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We offer a 30-day returns window from the date of delivery. Items must be unworn, unwashed, and in their original packaging with all tags attached. Sale items are eligible for exchange or store credit only.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I start a return?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>To initiate a return, email us at returns@kingdomapparel.com with your order number and reason for return. We&rsquo;ll send you a pre-paid returns label within 24 hours. Once we receive your item, refunds are processed within 3&ndash;5 business days.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I exchange an item for a different size?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. If you need a different size, simply start a return for the item and place a new order for the correct size. This ensures the fastest processing. If the item you want is low in stock, please contact us and we&rsquo;ll reserve it for you.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          When will I receive my refund?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Refunds are issued to your original payment method within 3&ndash;5 business days of us receiving your returned item. You&rsquo;ll receive an email confirmation once the refund has been processed. Please allow a further 3&ndash;5 days for the funds to appear in your account.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Products -->
+    <div id="faq-products" class="faq-tab-content">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I find the right size?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Visit our <a href="size-guide.html" style="color: var(--warm-brown); font-weight: 500;">Size Guide</a> for detailed measurements for all garment categories. Each product page also features a size chart specific to that item. If you&rsquo;re between sizes, we generally recommend sizing up for a more relaxed fit.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Are the colours accurate in product photos?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>We work hard to ensure our photography accurately represents each product. However, slight variations may occur due to screen calibration and lighting conditions. If you have any questions about a specific colour, please reach out before ordering.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How should I care for my garments?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Care instructions are printed on the label of every garment. Most of our pieces can be machine washed at 30&deg;C. We recommend washing dark and light colours separately, avoiding tumble drying where possible, and ironing on a low setting inside out to preserve the fabric and finish.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Will sold-out items be restocked?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Many of our pieces are produced in limited quantities. Where possible, we do restock popular styles. You can sign up for restock notifications on the individual product page. Follow us on Instagram for the first look at new drops and restocks.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Account -->
+    <div id="faq-account" class="faq-tab-content">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I need an account to place an order?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No, you can check out as a guest. However, creating an account allows you to track orders, save your addresses, manage your wishlist, and access exclusive member offers.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I reset my password?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Click &ldquo;Forgot Password&rdquo; on the login page and enter your email address. You&rsquo;ll receive a reset link within a few minutes. If you don&rsquo;t see it, check your spam folder. The link expires after 24 hours.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I unsubscribe from marketing emails?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>You can unsubscribe at any time by clicking the &ldquo;Unsubscribe&rdquo; link at the bottom of any marketing email. Alternatively, update your communication preferences in your account settings. Please allow up to 48 hours for the change to take effect.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Bottom CTA -->
+  <div class="faq-bottom-cta">
+    <h2>Still Need Help?</h2>
+    <p>Our customer care team is available Monday to Friday, 9am&ndash;6pm GMT.</p>
+    <div class="faq-cta-buttons">
+      <a href="contact.html" class="btn">Contact Us</a>
+      <a href="mailto:support@kingdomapparel.com" class="btn-outline">Email Support</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Kingdom Apparel</span>
+        <p>Premium fashion crafted for those who lead. Dress with authority, live with intention.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+          <li><a href="shop.html">New In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

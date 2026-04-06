@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kingdom Apparel &mdash; Checkout</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Checkout Header (simplified) -->
+  <header id="checkout-header">
+    <a href="index.html" class="logo-text">Kingdom Apparel</a>
+    <span class="checkout-secure-label">
+      <i class="fas fa-lock"></i> Secure Checkout
+    </span>
+    <a href="cart.html" class="btn-outline checkout-back-btn">
+      &larr; Back to Cart
+    </a>
+  </header>
+
+  <!-- Checkout Section -->
+  <section id="checkout-section">
+    <div class="checkout-layout">
+
+      <!-- LEFT: Checkout Form -->
+      <div class="checkout-form-col">
+
+        <!-- Step Indicator -->
+        <div class="step-indicator">
+          <div class="step active">
+            <span class="step-num">1</span>
+            <span>Information</span>
+          </div>
+          <span class="step-arrow">&rsaquo;</span>
+          <div class="step">
+            <span class="step-num">2</span>
+            <span>Shipping</span>
+          </div>
+          <span class="step-arrow">&rsaquo;</span>
+          <div class="step">
+            <span class="step-num">3</span>
+            <span>Payment</span>
+          </div>
+        </div>
+
+        <form id="checkout-form" novalidate>
+
+          <!-- Contact -->
+          <div class="checkout-section-title">Contact Information</div>
+          <div class="form-group">
+            <label for="co-email">Email Address</label>
+            <input type="email" id="co-email" name="email" placeholder="you@example.com">
+          </div>
+
+          <!-- Shipping Address -->
+          <div class="checkout-section-title">Shipping Address</div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-fname">First Name</label>
+              <input type="text" id="co-fname" name="first_name" placeholder="First name">
+            </div>
+            <div class="form-group">
+              <label for="co-lname">Last Name</label>
+              <input type="text" id="co-lname" name="last_name" placeholder="Last name">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="co-addr1">Address Line 1</label>
+            <input type="text" id="co-addr1" name="address1" placeholder="Street address">
+          </div>
+
+          <div class="form-group">
+            <label for="co-addr2">Address Line 2 <span class="label-optional">(optional)</span></label>
+            <input type="text" id="co-addr2" name="address2" placeholder="Apartment, suite, etc.">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="co-city">City</label>
+              <input type="text" id="co-city" name="city" placeholder="City">
+            </div>
+            <div class="form-group">
+              <label for="co-postcode">Postcode</label>
+              <input type="text" id="co-postcode" name="postcode" placeholder="e.g. W1F 8AB">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="co-country">Country</label>
+            <select id="co-country" name="country">
+              <option value="GB" selected>United Kingdom</option>
+              <option value="US">United States</option>
+              <option value="CA">Canada</option>
+              <option value="AU">Australia</option>
+              <option value="DE">Germany</option>
+              <option value="FR">France</option>
+              <option value="NG">Nigeria</option>
+              <option value="GH">Ghana</option>
+              <option value="ZA">South Africa</option>
+            </select>
+          </div>
+
+          <!-- Shipping Method -->
+          <div class="checkout-section-title">Shipping Method</div>
+          <div class="checkout-shipping-methods">
+
+            <label class="shipping-option">
+              <input type="radio" name="shipping" value="standard" checked>
+              <div class="shipping-option-info">
+                <strong>Standard Delivery</strong>
+                <span>3&ndash;5 business days</span>
+              </div>
+              <span class="shipping-price">FREE</span>
+            </label>
+
+            <label class="shipping-option">
+              <input type="radio" name="shipping" value="express">
+              <div class="shipping-option-info">
+                <strong>Express Delivery</strong>
+                <span>1&ndash;2 business days</span>
+              </div>
+              <span class="shipping-price">&pound;4.99</span>
+            </label>
+
+            <label class="shipping-option">
+              <input type="radio" name="shipping" value="nextday">
+              <div class="shipping-option-info">
+                <strong>Next Day Delivery</strong>
+                <span>Order before 2pm</span>
+              </div>
+              <span class="shipping-price">&pound;9.99</span>
+            </label>
+
+          </div>
+
+          <button type="submit" class="continue-btn">Continue to Payment</button>
+
+        </form>
+      </div>
+
+      <!-- RIGHT: Order Summary -->
+      <div class="checkout-summary">
+        <h3>Order Summary</h3>
+
+        <div class="checkout-item">
+          <img src="image/product1.jpg" alt="Men's Premium T-Shirt">
+          <div class="checkout-item-info">
+            <div class="checkout-item-name">Men's Premium T-Shirt</div>
+            <div class="checkout-item-variant">Size: M &mdash; Qty: 1</div>
+          </div>
+          <div class="checkout-item-price">&pound;124.00</div>
+        </div>
+
+        <div class="checkout-item">
+          <img src="image/product 2.jpg" alt="Classic Hoodie">
+          <div class="checkout-item-info">
+            <div class="checkout-item-name">Classic Hoodie</div>
+            <div class="checkout-item-variant">Size: L &mdash; Qty: 2</div>
+          </div>
+          <div class="checkout-item-price">&pound;178.00</div>
+        </div>
+
+        <div class="checkout-item">
+          <img src="image/1.jpg" alt="Slim Chinos">
+          <div class="checkout-item-info">
+            <div class="checkout-item-name">Slim Chinos</div>
+            <div class="checkout-item-variant">Size: 32 &mdash; Qty: 1</div>
+          </div>
+          <div class="checkout-item-price">&pound;95.00</div>
+        </div>
+
+        <hr class="checkout-summary-divider">
+
+        <!-- Promo Code -->
+        <div class="promo-row">
+          <div class="promo-input-group">
+            <input type="text" placeholder="Promo code">
+            <button type="button">Apply</button>
+          </div>
+        </div>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span>&pound;397.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span class="shipping-free">FREE</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span>&pound;397.00</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer>
+    <div class="checkout-footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

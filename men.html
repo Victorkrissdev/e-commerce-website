@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Collection — Kingdom Apparel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-logo">Kingdom Apparel</span>
+      <button id="close-menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="index.html">Home</a></li>
+      <li class="mobile-has-sub">
+        <a href="men.html">Men <i class="fas fa-chevron-down"></i></a>
+        <ul class="mobile-sub">
+          <li><a href="men.html">New Arrivals</a></li>
+          <li><a href="men.html">T-Shirts &amp; Tops</a></li>
+          <li><a href="men.html">Shirts</a></li>
+          <li><a href="men.html">Hoodies</a></li>
+          <li><a href="men.html">Jackets &amp; Coats</a></li>
+          <li><a href="men.html">Trousers</a></li>
+          <li><a href="men.html">Suits &amp; Blazers</a></li>
+        </ul>
+      </li>
+      <li class="mobile-has-sub">
+        <a href="women.html">Women <i class="fas fa-chevron-down"></i></a>
+        <ul class="mobile-sub">
+          <li><a href="women.html">New Arrivals</a></li>
+          <li><a href="women.html">Dresses</a></li>
+          <li><a href="women.html">Tops &amp; Blouses</a></li>
+          <li><a href="women.html">Bottoms</a></li>
+          <li><a href="women.html">Outerwear</a></li>
+          <li><a href="women.html">Co-ords &amp; Sets</a></li>
+        </ul>
+      </li>
+      <li><a href="shop.html" class="nav-sale">Sale</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+  </div>
+  <!-- Announcement Bar -->
+  <div id="announcement-bar">Free Shipping On Orders Over &pound;50 &mdash; Use Code: KINGDOM</div>
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="index.html" class="logo-text">Kingdom Apparel</a>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="men.html" class="active">Men <i class="fas fa-chevron-down"></i></a>
+          <div class="mega-dropdown">
+            <div class="mega-col">
+              <h6>New In</h6>
+              <ul>
+                <li><a href="men.html">New Arrivals</a></li>
+                <li><a href="men.html">Best Sellers</a></li>
+                <li><a href="men.html">Trending Now</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h6>Clothing</h6>
+              <ul>
+                <li><a href="men.html">T-Shirts &amp; Tops</a></li>
+                <li><a href="men.html">Shirts</a></li>
+                <li><a href="men.html">Hoodies &amp; Sweatshirts</a></li>
+                <li><a href="men.html">Jackets &amp; Coats</a></li>
+                <li><a href="men.html">Suits &amp; Blazers</a></li>
+                <li><a href="men.html">Trousers &amp; Chinos</a></li>
+                <li><a href="men.html">Shorts</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h6>Accessories</h6>
+              <ul>
+                <li><a href="shop.html">Bags &amp; Wallets</a></li>
+                <li><a href="shop.html">Belts</a></li>
+                <li><a href="shop.html">Hats &amp; Caps</a></li>
+                <li><a href="shop.html">Scarves</a></li>
+              </ul>
+            </div>
+            <div class="mega-col mega-banner">
+              <img src="image/new 2.jpg" alt="Men's Collection">
+              <span>New Season</span>
+            </div>
+          </div>
+        </li>
+        <li class="has-dropdown">
+          <a href="women.html">Women <i class="fas fa-chevron-down"></i></a>
+          <div class="mega-dropdown">
+            <div class="mega-col">
+              <h6>New In</h6>
+              <ul>
+                <li><a href="women.html">New Arrivals</a></li>
+                <li><a href="women.html">Best Sellers</a></li>
+                <li><a href="women.html">Trending Now</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h6>Clothing</h6>
+              <ul>
+                <li><a href="women.html">Dresses</a></li>
+                <li><a href="women.html">Tops &amp; Blouses</a></li>
+                <li><a href="women.html">Jumpers &amp; Cardigans</a></li>
+                <li><a href="women.html">Coats &amp; Jackets</a></li>
+                <li><a href="women.html">Trousers &amp; Leggings</a></li>
+                <li><a href="women.html">Skirts</a></li>
+                <li><a href="women.html">Co-ords &amp; Sets</a></li>
+              </ul>
+            </div>
+            <div class="mega-col">
+              <h6>Accessories</h6>
+              <ul>
+                <li><a href="shop.html">Bags &amp; Handbags</a></li>
+                <li><a href="shop.html">Scarves &amp; Wraps</a></li>
+                <li><a href="shop.html">Hats</a></li>
+                <li><a href="shop.html">Jewellery</a></li>
+              </ul>
+            </div>
+            <div class="mega-col mega-banner">
+              <img src="image/new 1.jpg" alt="Women's Collection">
+              <span>New Season</span>
+            </div>
+          </div>
+        </li>
+        <li><a href="shop.html" class="nav-sale">Sale</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="wishlist.html" aria-label="Wishlist"><i class="fas fa-heart"></i></a>
+        <a href="cart.html" class="cart-icon-wrapper" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Men Hero -->
+  <section class="gender-hero-pg">
+    <img src="image/new 2.jpg" alt="Men's Collection">
+    <div class="gender-hero-pg-content">
+      <h1>Men's Collection</h1>
+      <p>Sharp tailoring, premium fabrics, and effortless style crafted for the modern man.</p>
+      <a href="#men-products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Subcategory Nav -->
+  <nav class="subcat-nav" id="men-products">
+    <button class="subcat-btn active" data-subcat="all">All</button>
+    <button class="subcat-btn" data-subcat="tshirts">T-Shirts</button>
+    <button class="subcat-btn" data-subcat="shirts">Shirts</button>
+    <button class="subcat-btn" data-subcat="hoodies">Hoodies</button>
+    <button class="subcat-btn" data-subcat="jackets">Jackets</button>
+    <button class="subcat-btn" data-subcat="suits">Suits</button>
+    <button class="subcat-btn" data-subcat="trousers">Trousers</button>
+    <button class="subcat-btn" data-subcat="shorts">Shorts</button>
+  </nav>
+
+  <!-- Layout -->
+  <div class="gender-layout">
+    <!-- Sidebar -->
+    <aside class="gender-sidebar">
+      <div class="sidebar-section">
+        <h5>Size</h5>
+        <label class="filter-check"><input type="checkbox"> XS</label>
+        <label class="filter-check"><input type="checkbox"> S</label>
+        <label class="filter-check"><input type="checkbox" checked> M</label>
+        <label class="filter-check"><input type="checkbox" checked> L</label>
+        <label class="filter-check"><input type="checkbox"> XL</label>
+        <label class="filter-check"><input type="checkbox"> XXL</label>
+      </div>
+      <div class="sidebar-section">
+        <h5>Colour</h5>
+        <div class="color-dots">
+          <div class="color-dot active" style="background:#1A1A1A;" title="Black"></div>
+          <div class="color-dot" style="background:#fff;border-color:#EDE8DC;" title="White"></div>
+          <div class="color-dot" style="background:#7B4F2E;" title="Brown"></div>
+          <div class="color-dot" style="background:#C9A96E;" title="Tan"></div>
+          <div class="color-dot" style="background:#2C3E50;" title="Navy"></div>
+          <div class="color-dot" style="background:#5D4037;" title="Chocolate"></div>
+          <div class="color-dot" style="background:#616161;" title="Grey"></div>
+          <div class="color-dot" style="background:#1B5E20;" title="Forest"></div>
+        </div>
+      </div>
+      <div class="sidebar-section">
+        <h5>Price Range</h5>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <input type="number" placeholder="Min" style="width:80px;padding:8px 10px;border:1px solid #EDE8DC;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:13px;outline:none;">
+          <span style="color:#8C7B6B;font-size:12px;">—</span>
+          <input type="number" placeholder="Max" style="width:80px;padding:8px 10px;border:1px solid #EDE8DC;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:13px;outline:none;">
+        </div>
+        <button style="margin-top:12px;width:100%;padding:10px;background:#2C1A0E;color:#F5F0E8;border:none;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:12px;letter-spacing:1px;text-transform:uppercase;cursor:pointer;">Apply</button>
+      </div>
+      <div class="sidebar-section">
+        <h5>Style</h5>
+        <label class="filter-check"><input type="checkbox"> Casual</label>
+        <label class="filter-check"><input type="checkbox"> Formal</label>
+        <label class="filter-check"><input type="checkbox"> Smart Casual</label>
+        <label class="filter-check"><input type="checkbox"> Sportswear</label>
+      </div>
+    </aside>
+
+    <!-- Main Grid -->
+    <main class="gender-shop-main">
+      <div class="shop-top-bar">
+        <span class="items-count">Showing 24 items</span>
+        <select class="sort-select">
+          <option>Featured</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Newest</option>
+          <option>Best Selling</option>
+        </select>
+      </div>
+      <div class="gender-pro-grid">
+
+        <!-- 1 T-Shirts -->
+        <div class="pro" data-category="men" data-subcat="tshirts">
+          <div class="pro-badge-top"><span class="badge-hot">Hot</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1617196034092-e85a61b3b38e?w=400&h=500&fit=crop&auto=format" alt="Essential Crew Tee">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Essential Crew Tee</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;38.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 2 Shirts -->
+        <div class="pro" data-category="men" data-subcat="shirts">
+          <div class="pro-badge-top"><span class="badge-new-in">New In</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/product1.jpg" alt="Men's Linen Shirt">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Men's Linen Shirt</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;89.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 3 Hoodies -->
+        <div class="pro" data-category="men" data-subcat="hoodies">
+          <div class="pro-badge-top"><span class="badge-trending">Trending</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/5.jpg" alt="Premium Hoodie">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Premium Hoodie</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;118.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 4 Jackets -->
+        <div class="pro" data-category="men" data-subcat="jackets">
+          <div class="pro-badge-top"><span class="badge-new-in">New In</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/new 2.jpg" alt="Oversized Coach Jacket">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Oversized Coach Jacket</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;155.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 5 Suits -->
+        <div class="pro" data-category="men" data-subcat="suits">
+          <div class="pro-badge-top"><span class="badge-hot">Hot</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/new 5.jpg" alt="Tailored Blazer">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Tailored Blazer</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;185.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 6 Trousers -->
+        <div class="pro" data-category="men" data-subcat="trousers">
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/2.jpg" alt="Men's Slim Chinos">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Men's Slim Chinos</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;95.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 7 T-Shirts -->
+        <div class="pro" data-category="men" data-subcat="tshirts">
+          <div class="pro-badge-top"><span class="badge-sale-pct">-25%</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop&auto=format" alt="Graphic Print Tee">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Graphic Print Tee</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <div class="pro-price-row">
+              <h4>&pound;29.25</h4>
+              <span class="pro-price-old">&pound;39.00</span>
+            </div>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 8 Shirts -->
+        <div class="pro" data-category="men" data-subcat="shirts">
+          <div class="pro-badge-top"><span class="badge-trending">Trending</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/new 8.jpg" alt="Classic Oxford Shirt">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Classic Oxford Shirt</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;79.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 9 Jackets -->
+        <div class="pro" data-category="men" data-subcat="jackets">
+          <div class="pro-badge-top"><span class="badge-hot">Hot</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=400&h=500&fit=crop&auto=format" alt="Leather Biker Jacket">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Leather Biker Jacket</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;245.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 10 Hoodies -->
+        <div class="pro" data-category="men" data-subcat="hoodies">
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=400&h=500&fit=crop&auto=format" alt="Kingdom Zip Hoodie">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Kingdom Zip Hoodie</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;98.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 11 Suits -->
+        <div class="pro" data-category="men" data-subcat="suits">
+          <div class="pro-badge-top"><span class="badge-new-in">New In</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1520975661595-6453be3f7070?w=400&h=500&fit=crop&auto=format" alt="Two-Piece Suit">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Two-Piece Suit</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;320.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 12 Trousers -->
+        <div class="pro" data-category="men" data-subcat="trousers">
+          <div class="pro-badge-top"><span class="badge-sale-pct">-20%</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&h=500&fit=crop&auto=format" alt="Tailored Wool Trousers">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Tailored Wool Trousers</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <div class="pro-price-row">
+              <h4>&pound;96.00</h4>
+              <span class="pro-price-old">&pound;120.00</span>
+            </div>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 13 T-Shirts -->
+        <div class="pro" data-category="men" data-subcat="tshirts">
+          <div class="pro-badge-top"><span class="badge-trending">Trending</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop&auto=format" alt="Oversized Polo Tee">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Oversized Polo Tee</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;52.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 14 Shirts -->
+        <div class="pro" data-category="men" data-subcat="shirts">
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=400&h=500&fit=crop&auto=format" alt="Chambray Button Shirt">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Chambray Button Shirt</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;72.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 15 Jackets -->
+        <div class="pro" data-category="men" data-subcat="jackets">
+          <div class="pro-badge-top"><span class="badge-new-in">New In</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/next1.jpg" alt="Waxed Cotton Jacket">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Waxed Cotton Jacket</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;198.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 16 Shorts -->
+        <div class="pro" data-category="men" data-subcat="shorts">
+          <div class="pro-badge-top"><span class="badge-hot">Hot</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1602810316693-3667c854239a?w=400&h=500&fit=crop&auto=format" alt="Chino Shorts">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Chino Shorts</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;58.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 17 Hoodies -->
+        <div class="pro" data-category="men" data-subcat="hoodies">
+          <div class="pro-badge-top"><span class="badge-sale-pct">-30%</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1548864458-21b77de6a6e3?w=400&h=500&fit=crop&auto=format" alt="Heavyweight Sweatshirt">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Heavyweight Sweatshirt</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="pro-price-row">
+              <h4>&pound;69.30</h4>
+              <span class="pro-price-old">&pound;99.00</span>
+            </div>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 18 Trousers -->
+        <div class="pro" data-category="men" data-subcat="trousers">
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=500&fit=crop&auto=format" alt="Jogger Trousers">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Jogger Trousers</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;78.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 19 Suits -->
+        <div class="pro" data-category="men" data-subcat="suits">
+          <div class="pro-badge-top"><span class="badge-trending">Trending</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1611516818256-27c8f820b8f0?w=400&h=500&fit=crop&auto=format" alt="Double-Breasted Blazer">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Double-Breasted Blazer</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;228.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 20 Shirts -->
+        <div class="pro" data-category="men" data-subcat="shirts">
+          <div class="pro-badge-top"><span class="badge-new-in">New In</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1598032895397-b9472444bf93?w=400&h=500&fit=crop&auto=format" alt="Floral Resort Shirt">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Floral Resort Shirt</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <h4>&pound;68.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 21 T-Shirts -->
+        <div class="pro" data-category="men" data-subcat="tshirts">
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=400&h=500&fit=crop&auto=format" alt="Slim Fit V-Neck Tee">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Slim Fit V-Neck Tee</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;34.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 22 Shorts -->
+        <div class="pro" data-category="men" data-subcat="shorts">
+          <div class="pro-badge-top"><span class="badge-sale-pct">-15%</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&auto=format" alt="Swim Shorts">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Swim Shorts</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            <div class="pro-price-row">
+              <h4>&pound;42.50</h4>
+              <span class="pro-price-old">&pound;50.00</span>
+            </div>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 23 Jackets -->
+        <div class="pro" data-category="men" data-subcat="jackets">
+          <div class="pro-badge-top"><span class="badge-trending">Trending</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/slide1.jpg" alt="Quilted Puffer Jacket">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Quilted Puffer Jacket</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;175.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 24 Trousers -->
+        <div class="pro" data-category="men" data-subcat="trousers">
+          <div class="pro-badge-top"><span class="badge-hot">Hot</span></div>
+          <div class="pro-quick-actions">
+            <button class="pro-action-btn" aria-label="Add to wishlist"><i class="fas fa-heart"></i></button>
+            <button class="pro-action-btn" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+          <a href="sproduct.html">
+            <div class="pro-img-wrapper">
+              <img src="image/new 8.jpg" alt="Cargo Utility Trousers">
+            </div>
+          </a>
+          <div class="des">
+            <span>Kingdom Apparel</span>
+            <h5>Cargo Utility Trousers</h5>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <h4>&pound;108.00</h4>
+          </div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Newsletter -->
+  <section id="newsletter">
+    <h2>Join The Kingdom</h2>
+    <p>Get exclusive access to new drops and member-only offers</p>
+    <form class="newsletter-form" onsubmit="return false;">
+      <input type="email" placeholder="Your email address">
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Kingdom Apparel</span>
+        <p>Premium fashion crafted for those who lead. Dress with authority, live with intention.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="press.html">Press</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="shipping.html">Shipping &amp; Returns</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="track-order.html">Track Order</a></li>
+          <li><a href="gift-cards.html">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+          <li><a href="shop.html">New In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="cookies.html">Cookies</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

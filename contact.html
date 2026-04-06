@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kingdom Apparel &mdash; Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-logo">Kingdom Apparel</span>
+      <button id="close-menu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div id="announcement-bar">
+    Free Shipping On Orders Over &pound;50 &mdash; Use Code: KINGDOM
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="index.html" class="logo-text">Kingdom Apparel</a>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="cart.html" class="cart-icon-wrapper" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contact Hero -->
+  <section id="contact-hero">
+    <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</p>
+    <h1>Get In Touch</h1>
+    <p>We're here to help &mdash; reach out any time</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact-section">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info">
+        <h3>We'd Love To Hear From You</h3>
+        <p>Have a question about sizing, an order, or just want to say hello? Our team responds within 24 hours.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="contact-detail-text">
+            <h4>Address</h4>
+            <p>12 Fashion Row, London, W1F 8AB</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-detail-text">
+            <h4>Email</h4>
+            <a href="mailto:hello@kingdomapparel.com">hello@kingdomapparel.com</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+          <div class="contact-detail-text">
+            <h4>Phone</h4>
+            <a href="tel:+442079460123">+44 20 7946 0123</a>
+          </div>
+        </div>
+
+        <div class="opening-hours">
+          <h4>Opening Hours</h4>
+          <div class="hours-row">
+            <span>Monday &ndash; Friday</span>
+            <span>9:00am &ndash; 6:00pm</span>
+          </div>
+          <div class="hours-row">
+            <span>Saturday</span>
+            <span>10:00am &ndash; 4:00pm</span>
+          </div>
+          <div class="hours-row">
+            <span>Sunday</span>
+            <span>Closed</span>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="#" class="contact-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="contact-social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="contact-social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="contact-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrapper">
+        <h3>Send Us A Message</h3>
+
+        <!-- Success Message (hidden until form submit) -->
+        <div class="form-success" id="form-success">
+          <h4>Message Sent!</h4>
+          <p>Thank you! We'll be in touch within 24 hours.</p>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="cf-name">Full Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name">
+            <span class="form-error-msg" id="err-name"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-email">Email Address</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com">
+            <span class="form-error-msg" id="err-email"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-subject">Subject</label>
+            <select id="cf-subject" name="subject">
+              <option value="">Select a subject&hellip;</option>
+              <option value="general">General Enquiry</option>
+              <option value="order">Order Issue</option>
+              <option value="returns">Returns</option>
+              <option value="partnership">Partnership</option>
+              <option value="other">Other</option>
+            </select>
+            <span class="form-error-msg" id="err-subject"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" placeholder="Tell us how we can help&hellip;"></textarea>
+            <span class="form-error-msg" id="err-message"></span>
+          </div>
+
+          <button type="submit" class="form-submit-btn">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Map Placeholder -->
+  <div id="map-placeholder">
+    <i class="fas fa-map-marker-alt"></i>
+    <h3>Find Us</h3>
+    <p>12 Fashion Row, London, W1F 8AB</p>
+  </div>
+
+  <!-- FAQ Strip -->
+  <section id="contact-faq">
+    <div class="section-header">
+      <h2>Frequently Asked Questions</h2>
+      <p>Quick answers to common questions</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How long does shipping take?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Standard delivery takes 3&ndash;5 business days. We also offer next-day delivery for orders placed before 2pm on weekdays. International orders typically arrive within 7&ndash;14 business days depending on the destination.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What is your returns policy?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>We offer free returns within 30 days of purchase on all unworn, unwashed items with original tags attached. Simply complete our returns form online and drop off at any Royal Mail or DHL location.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you ship internationally?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes, we ship to over 40 countries worldwide. International shipping rates and estimated delivery times are calculated at checkout. Please visit our Shipping page for a full list of supported countries and rates.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How do I track my order?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Once your order is dispatched, you'll receive a confirmation email with a tracking link. You can also track your order by logging into your account or entering your order number on our Track Order page.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Kingdom Apparel</span>
+        <p>Premium fashion crafted for those who lead. Dress with authority, live with intention.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+          <li><a href="shop.html">New In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

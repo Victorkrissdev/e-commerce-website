@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kingdom Apparel &mdash; Size Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-logo">Kingdom Apparel</span>
+      <button id="close-menu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div id="announcement-bar">
+    Free Shipping On Orders Over &pound;50 &mdash; Use Code: KINGDOM
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="index.html" class="logo-text">Kingdom Apparel</a>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="cart.html" class="cart-icon-wrapper" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Size Guide Hero -->
+  <section id="size-hero">
+    <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Size Guide</p>
+    <h1>Size Guide</h1>
+    <p>Find your perfect fit with our detailed size charts and measurement guide.</p>
+  </section>
+
+  <!-- Size Tables -->
+  <section id="size-section">
+
+    <div class="size-intro">
+      <p>All measurements below are body measurements in inches and centimetres. For the best fit, measure yourself and compare to the charts below. If you are between sizes, we recommend sizing up.</p>
+    </div>
+
+    <!-- Unit Toggle -->
+    <div class="unit-toggle">
+      <button class="unit-btn active" data-unit="in">Inches</button>
+      <button class="unit-btn" data-unit="cm">Centimetres</button>
+    </div>
+
+    <!-- Men's Tops -->
+    <div class="size-table-section">
+      <h3 class="size-table-title">Men&rsquo;s Tops &amp; Outerwear</h3>
+      <div class="size-table-wrapper">
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Chest</th>
+              <th>Waist</th>
+              <th>Shoulder</th>
+              <th>Length</th>
+            </tr>
+          </thead>
+          <tbody class="unit-in">
+            <tr><td>XS</td><td>34&ndash;36</td><td>28&ndash;30</td><td>16</td><td>26</td></tr>
+            <tr><td>S</td><td>36&ndash;38</td><td>30&ndash;32</td><td>17</td><td>27</td></tr>
+            <tr><td>M</td><td>38&ndash;40</td><td>32&ndash;34</td><td>18</td><td>28</td></tr>
+            <tr><td>L</td><td>40&ndash;42</td><td>34&ndash;36</td><td>19</td><td>29</td></tr>
+            <tr><td>XL</td><td>42&ndash;44</td><td>36&ndash;38</td><td>20</td><td>30</td></tr>
+            <tr><td>XXL</td><td>44&ndash;46</td><td>38&ndash;40</td><td>21</td><td>31</td></tr>
+          </tbody>
+          <tbody class="unit-cm" style="display:none;">
+            <tr><td>XS</td><td>86&ndash;91</td><td>71&ndash;76</td><td>41</td><td>66</td></tr>
+            <tr><td>S</td><td>91&ndash;97</td><td>76&ndash;81</td><td>43</td><td>69</td></tr>
+            <tr><td>M</td><td>97&ndash;102</td><td>81&ndash;86</td><td>46</td><td>71</td></tr>
+            <tr><td>L</td><td>102&ndash;107</td><td>86&ndash;91</td><td>48</td><td>74</td></tr>
+            <tr><td>XL</td><td>107&ndash;112</td><td>91&ndash;97</td><td>51</td><td>76</td></tr>
+            <tr><td>XXL</td><td>112&ndash;117</td><td>97&ndash;102</td><td>53</td><td>79</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Men's Trousers -->
+    <div class="size-table-section">
+      <h3 class="size-table-title">Men&rsquo;s Trousers &amp; Chinos</h3>
+      <div class="size-table-wrapper">
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Waist</th>
+              <th>Hip</th>
+              <th>Inseam</th>
+              <th>Rise</th>
+            </tr>
+          </thead>
+          <tbody class="unit-in">
+            <tr><td>28</td><td>36&ndash;38</td><td>30</td><td>10</td></tr>
+            <tr><td>30</td><td>38&ndash;40</td><td>31</td><td>10.5</td></tr>
+            <tr><td>32</td><td>40&ndash;42</td><td>31</td><td>11</td></tr>
+            <tr><td>34</td><td>42&ndash;44</td><td>32</td><td>11.5</td></tr>
+            <tr><td>36</td><td>44&ndash;46</td><td>32</td><td>12</td></tr>
+            <tr><td>38</td><td>46&ndash;48</td><td>32</td><td>12.5</td></tr>
+          </tbody>
+          <tbody class="unit-cm" style="display:none;">
+            <tr><td>71</td><td>91&ndash;97</td><td>76</td><td>25</td></tr>
+            <tr><td>76</td><td>97&ndash;102</td><td>79</td><td>27</td></tr>
+            <tr><td>81</td><td>102&ndash;107</td><td>79</td><td>28</td></tr>
+            <tr><td>86</td><td>107&ndash;112</td><td>81</td><td>29</td></tr>
+            <tr><td>91</td><td>112&ndash;117</td><td>81</td><td>30</td></tr>
+            <tr><td>97</td><td>117&ndash;122</td><td>81</td><td>32</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Women's Tops -->
+    <div class="size-table-section">
+      <h3 class="size-table-title">Women&rsquo;s Tops &amp; Dresses</h3>
+      <div class="size-table-wrapper">
+        <table class="size-guide-table">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>UK</th>
+              <th>Bust</th>
+              <th>Waist</th>
+              <th>Hip</th>
+            </tr>
+          </thead>
+          <tbody class="unit-in">
+            <tr><td>XS</td><td>6&ndash;8</td><td>31&ndash;33</td><td>24&ndash;26</td><td>34&ndash;36</td></tr>
+            <tr><td>S</td><td>8&ndash;10</td><td>33&ndash;35</td><td>26&ndash;28</td><td>36&ndash;38</td></tr>
+            <tr><td>M</td><td>10&ndash;12</td><td>35&ndash;37</td><td>28&ndash;30</td><td>38&ndash;40</td></tr>
+            <tr><td>L</td><td>12&ndash;14</td><td>37&ndash;40</td><td>30&ndash;33</td><td>40&ndash;43</td></tr>
+            <tr><td>XL</td><td>14&ndash;16</td><td>40&ndash;43</td><td>33&ndash;36</td><td>43&ndash;46</td></tr>
+            <tr><td>XXL</td><td>16&ndash;18</td><td>43&ndash;46</td><td>36&ndash;39</td><td>46&ndash;49</td></tr>
+          </tbody>
+          <tbody class="unit-cm" style="display:none;">
+            <tr><td>XS</td><td>6&ndash;8</td><td>79&ndash;84</td><td>61&ndash;66</td><td>86&ndash;91</td></tr>
+            <tr><td>S</td><td>8&ndash;10</td><td>84&ndash;89</td><td>66&ndash;71</td><td>91&ndash;97</td></tr>
+            <tr><td>M</td><td>10&ndash;12</td><td>89&ndash;94</td><td>71&ndash;76</td><td>97&ndash;102</td></tr>
+            <tr><td>L</td><td>12&ndash;14</td><td>94&ndash;102</td><td>76&ndash;84</td><td>102&ndash;109</td></tr>
+            <tr><td>XL</td><td>14&ndash;16</td><td>102&ndash;109</td><td>84&ndash;91</td><td>109&ndash;117</td></tr>
+            <tr><td>XXL</td><td>16&ndash;18</td><td>109&ndash;117</td><td>91&ndash;99</td><td>117&ndash;124</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- How to Measure -->
+  <section id="how-to-measure">
+    <div class="section-header">
+      <h2>How to Measure</h2>
+    </div>
+
+    <div class="measure-grid">
+
+      <div class="measure-card">
+        <span class="measure-icon">📏</span>
+        <h3>Chest</h3>
+        <p>Measure around the fullest part of your chest, keeping the tape horizontal and parallel to the ground. Keep your arms relaxed at your sides.</p>
+      </div>
+
+      <div class="measure-card">
+        <span class="measure-icon">🎽</span>
+        <h3>Waist</h3>
+        <p>Measure around your natural waistline, which is the narrowest part of your torso. Keep the tape snug but not tight, and breathe naturally.</p>
+      </div>
+
+      <div class="measure-card">
+        <span class="measure-icon">📐</span>
+        <h3>Hip</h3>
+        <p>Stand with your feet together and measure around the fullest part of your hips and bottom, keeping the tape level all the way around.</p>
+      </div>
+
+      <div class="measure-card">
+        <span class="measure-icon">🧵</span>
+        <h3>Inseam</h3>
+        <p>Measure from your crotch to the bottom of your ankle along the inside of your leg. It helps to have a second person assist with this measurement.</p>
+      </div>
+
+      <div class="measure-card">
+        <span class="measure-icon">↕️</span>
+        <h3>Shoulder</h3>
+        <p>Measure from the edge of one shoulder to the other across the back, from the point where the shoulder meets the sleeve seam on both sides.</p>
+      </div>
+
+      <div class="measure-card">
+        <span class="measure-icon">📍</span>
+        <h3>Length</h3>
+        <p>For tops, measure from the highest point of the shoulder (near the neck) straight down to the hem. For trousers, measure from the waistband to the hem.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Size Note -->
+  <p class="size-note">
+    Still unsure? Our team is happy to help &mdash; <a href="contact.html">contact us</a> or visit our <a href="faq.html">FAQ page</a> for more information.
+  </p>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Kingdom Apparel</span>
+        <p>Premium fashion crafted for those who lead. Dress with authority, live with intention.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+          <li><a href="shop.html">New In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

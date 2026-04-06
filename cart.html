@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kingdom Apparel &mdash; Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay"></div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu">
+    <div class="mobile-menu-header">
+      <span class="mobile-menu-logo">Kingdom Apparel</span>
+      <button id="close-menu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+  </div>
+
+  <!-- Announcement Bar -->
+  <div id="announcement-bar">
+    Free Shipping On Orders Over &pound;50 &mdash; Use Code: KINGDOM
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <nav>
+      <a href="index.html" class="logo-text">Kingdom Apparel</a>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+      <div class="header-icons">
+        <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+        <a href="cart.html" class="cart-icon-wrapper" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span id="cart-count">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Cart Hero -->
+  <div id="cart-page-hero">
+    <p class="breadcrumb"><a href="index.html">Home</a><span>/</span>Cart</p>
+    <h1>Your Cart</h1>
+  </div>
+
+  <!-- Cart Section -->
+  <section id="cart-section">
+    <div class="cart-layout">
+
+      <!-- LEFT: Cart Table -->
+      <div class="cart-left">
+
+        <!-- Empty Cart State (hidden by default) -->
+        <div id="empty-cart">
+          <i class="fas fa-shopping-bag"></i>
+          <h3>Your cart is empty</h3>
+          <p>Looks like you haven't added anything yet.</p>
+          <a href="shop.html" class="btn">Start Shopping</a>
+        </div>
+
+        <!-- Cart Table -->
+        <div class="cart-table-wrapper">
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th class="th-center">Remove</th>
+              </tr>
+            </thead>
+            <tbody>
+
+              <!-- Row 1 -->
+              <tr>
+                <td>
+                  <div class="cart-product-cell">
+                    <img src="image/product1.jpg" alt="Men's T-Shirt">
+                  </div>
+                </td>
+                <td>
+                  <div class="cart-product-name">Men's Premium T-Shirt</div>
+                  <div class="cart-product-variant">Size: M &mdash; Colour: Sand</div>
+                </td>
+                <td class="row-price">&pound;124.00</td>
+                <td>
+                  <div class="cart-qty-control">
+                    <button class="cart-qty-btn cart-minus" aria-label="Decrease">&minus;</button>
+                    <input class="cart-qty-input" type="number" value="1" min="1" readonly>
+                    <button class="cart-qty-btn cart-plus" aria-label="Increase">&#43;</button>
+                  </div>
+                </td>
+                <td class="row-total">&pound;124.00</td>
+                <td>
+                  <button class="cart-remove-btn" aria-label="Remove item">&times;</button>
+                </td>
+              </tr>
+
+              <!-- Row 2 -->
+              <tr>
+                <td>
+                  <div class="cart-product-cell">
+                    <img src="image/product 2.jpg" alt="Classic Hoodie">
+                  </div>
+                </td>
+                <td>
+                  <div class="cart-product-name">Classic Hoodie</div>
+                  <div class="cart-product-variant">Size: L &mdash; Colour: Stone</div>
+                </td>
+                <td class="row-price">&pound;89.00</td>
+                <td>
+                  <div class="cart-qty-control">
+                    <button class="cart-qty-btn cart-minus" aria-label="Decrease">&minus;</button>
+                    <input class="cart-qty-input" type="number" value="2" min="1" readonly>
+                    <button class="cart-qty-btn cart-plus" aria-label="Increase">&#43;</button>
+                  </div>
+                </td>
+                <td class="row-total">&pound;178.00</td>
+                <td>
+                  <button class="cart-remove-btn" aria-label="Remove item">&times;</button>
+                </td>
+              </tr>
+
+              <!-- Row 3 -->
+              <tr>
+                <td>
+                  <div class="cart-product-cell">
+                    <img src="image/1.jpg" alt="Slim Chinos">
+                  </div>
+                </td>
+                <td>
+                  <div class="cart-product-name">Slim Chinos</div>
+                  <div class="cart-product-variant">Size: 32 &mdash; Colour: Taupe</div>
+                </td>
+                <td class="row-price">&pound;95.00</td>
+                <td>
+                  <div class="cart-qty-control">
+                    <button class="cart-qty-btn cart-minus" aria-label="Decrease">&minus;</button>
+                    <input class="cart-qty-input" type="number" value="1" min="1" readonly>
+                    <button class="cart-qty-btn cart-plus" aria-label="Increase">&#43;</button>
+                  </div>
+                </td>
+                <td class="row-total">&pound;95.00</td>
+                <td>
+                  <button class="cart-remove-btn" aria-label="Remove item">&times;</button>
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cart-footer-row">
+          <a href="shop.html" class="btn-outline-dark">
+            <i class="fas fa-arrow-left"></i> Continue Shopping
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Order Summary -->
+      <div class="cart-summary">
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="summary-subtotal">&pound;397.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span class="shipping-free">FREE</span>
+        </div>
+        <div class="summary-row total">
+          <span>Estimated Total</span>
+          <span id="summary-total">&pound;397.00</span>
+        </div>
+
+        <div class="promo-row">
+          <p class="size-label promo-label">Promo Code</p>
+          <div class="promo-input-group">
+            <input type="text" placeholder="Enter code">
+            <button type="button">Apply</button>
+          </div>
+        </div>
+
+        <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa fa-2x"></i>
+          <i class="fab fa-cc-mastercard fa-2x"></i>
+          <i class="fab fa-cc-paypal fa-2x"></i>
+          <i class="fab fa-cc-apple-pay fa-2x"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Kingdom Apparel</span>
+        <p>Premium fashion crafted for those who lead. Dress with authority, live with intention.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+          <li><a href="shop.html">New In</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2025 Kingdom Apparel. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
